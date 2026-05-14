@@ -1,0 +1,11 @@
+legitimate,https://www.google.com
+legitimate,https://www.wikipedia.org
+legitimate,https://www.github.com
+legitimate,https://www.microsoft.com
+legitimate,https://www.apple.com
+phishing,http://paypal.com.verify-login.xyz
+phishing,http://secure-login.bankofamerica.com.security-check.ru
+phishing,http://google.secure-login-update.net
+phishing,http://facebook.com.login-verify-account.cn
+phishing,http://update-instagram.com.verify-login.info
+
